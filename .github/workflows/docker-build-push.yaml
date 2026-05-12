@@ -27,4 +27,4 @@ jobs:
         with:
           context: .
           push: true
-          tags: findianliu/docker-activity:latestgit
+          tags: findianliu/docker-activity:latest
